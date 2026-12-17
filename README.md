@@ -87,11 +87,3 @@ For final predictions, comments predicted as `0` by Stage 1 remain `0`, while co
    jupyter notebook comment-category-prediction.ipynb
    ```
    Running all cells generates `submission.csv` in the project root directory.
-
-## Updates Made From the Kaggle Export
-
-- Renamed the exported notebook to `comment-category-prediction.ipynb`.
-- Replaced `/kaggle/input/comment-category-prediction-challenge/*.csv` and `/kaggle/working/submission.csv` with local relative paths (`comment-category-prediction-challenge/` and `submission.csv`), keeping a fallback to `/kaggle/input/` if executed on Kaggle.
-- Moved `np.log1p` transformation of skewed columns into the `ColumnTransformer` pipeline so it applies consistently across training, validation, and test inference.
-- Fixed the XGBoost parameter name in the final Stage 1 pipeline (`model__subsample=0.8` → `subsample=0.8`).
-- Added `.fillna("")` for test `comment` text prior to TF-IDF vectorization.
