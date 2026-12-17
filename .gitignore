@@ -1,0 +1,12 @@
+# Dataset CSVs (downloaded from Kaggle: comment-category-prediction-challenge)
+comment-category-prediction-challenge/
+*.csv
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
